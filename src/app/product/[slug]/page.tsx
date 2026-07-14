@@ -228,7 +228,7 @@ export default function ProductPage() {
 
               <p className="text-xs text-gray-600">
                 Limited time offer · Feel the divine energy ✨ <br />
-                It takes 7 days for the order to be delivered
+                It takes 7 working days for the order to be delivered
               </p>
             </div>
 
