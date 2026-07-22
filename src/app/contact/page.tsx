@@ -58,7 +58,9 @@ export default function ContactPage() {
                 <Phone className="text-orange-500" size={24} />
               </div>
               <div>
-                <p className="font-semibold text-gray-700">Text Us</p>
+                <p className="font-semibold text-gray-700">
+                  Text Us(Whatsapp Text Only)
+                </p>
                 <p className="text-gray-600 text-sm">+91 88824 70657</p>
                 <p className="text-gray-400 text-xs">
                   Mon - Sat, 9 AM - 7 PM IST
@@ -67,7 +69,7 @@ export default function ContactPage() {
             </div>
 
             {/* Email Card */}
-            <div className="bg-white border rounded-xl p-4 shadow-md flex items-center gap-4">
+            {/* <div className="bg-white border rounded-xl p-4 shadow-md flex items-center gap-4">
               <div className="p-3 bg-orange-100 rounded-xl">
                 <Mail className="text-orange-500" size={24} />
               </div>
@@ -80,7 +82,7 @@ export default function ContactPage() {
                   We respond within 24 hours
                 </p>
               </div>
-            </div>
+            </div> */}
           </div>
 
           {/* Right Image */}
