@@ -174,9 +174,9 @@ export default function Footer() {
                   Ghaziabad, Uttar Pradesh 201020
                 </Link>
               </li>
-              <li className="flex gap-2 items-center">
+              {/* <li className="flex gap-2 items-center">
                 <Phone size={18} /> +91 88824 70657
-              </li>
+              </li> */}
             </ul>
 
             {/* Social Icons */}
