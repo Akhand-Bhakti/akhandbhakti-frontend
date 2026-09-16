@@ -4,7 +4,6 @@ const ShippingPolicy = () => {
   return (
     <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-100 via-gray-50 to-slate-200 px-4 py-14">
       <div className="relative w-full max-w-5xl bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden">
-
         {/* Decorative Top Bar */}
         <div className="h-2 bg-gradient-to-r from-amber-500 via-orange-500 to-yellow-500"></div>
 
@@ -23,7 +22,6 @@ const ShippingPolicy = () => {
 
         {/* Content */}
         <div className="px-6 sm:px-10 py-10 space-y-10 text-gray-800 leading-relaxed">
-
           <p>
             AkhandBhakti ships spiritual products worldwide with care and
             devotion.
@@ -35,7 +33,7 @@ const ShippingPolicy = () => {
               1. Order Processing Time
             </h2>
             <ul className="list-disc pl-10 space-y-2">
-              <li>Orders are processed within 2–5 business days</li>
+              <li>Orders are processed within 7–10 business days</li>
               <li>
                 Abhimantrit products may require additional processing time
               </li>
@@ -48,14 +46,13 @@ const ShippingPolicy = () => {
               2. Estimated Delivery Time
             </h2>
             <ul className="list-disc pl-10 space-y-2 mb-3">
-              <li>India: 3–7 business days</li>
+              <li>India: 7–10 business days</li>
               <li>
-                International: 7–21 business days (depending on country & customs)
+                International: 10–21 business days (depending on country &
+                customs)
               </li>
             </ul>
-            <p>
-              Delivery timelines are estimates and not guaranteed.
-            </p>
+            <p>Delivery timelines are estimates and not guaranteed.</p>
           </div>
 
           {/* Section 3 */}
