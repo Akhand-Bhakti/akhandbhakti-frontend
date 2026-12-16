@@ -61,7 +61,8 @@ export default function ContactPage() {
                 <p className="font-semibold text-gray-700">
                   Text Us(Whatsapp Text Only)
                 </p>
-                <p className="text-gray-600 text-sm">+91 88824 70657</p>
+                <p className="text-gray-600 text-sm">+91 88824 70657,</p>
+                <p className="text-gray-600 text-sm">+91 97174 99719</p>
                 <p className="text-gray-400 text-xs">
                   Mon - Sat, 9 AM - 7 PM IST
                 </p>
